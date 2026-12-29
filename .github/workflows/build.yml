@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o CallNote_x5f_v1.zip
+        run: unzip -o CallNote_x5f_x5f_x5f_v1.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
